@@ -1,8 +1,8 @@
 # SiteGuardian
 
-![GitHub repo size](https://img.shields.io/github/repo-size/ahsan201/SiteGuardian-Acres-Project)
-![GitHub contributors](https://img.shields.io/github/contributors/ahsan201/SiteGuardian-Acres-Project)
-![GitHub forks](https://img.shields.io/github/forks/ahsan201/SiteGuardian-Acres-Project?style=social)
+![GitHub repo size](https://img.shields.io/github/repo-size/ahsan-niloy/SiteGuardian-Acres-Project)
+![GitHub contributors](https://img.shields.io/github/contributors/ahsan-niloy/SiteGuardian-Acres-Project)
+![GitHub forks](https://img.shields.io/github/forks/ahsan-niloy/SiteGuardian-Acres-Project?style=social)
 ![Twitter Follow](https://img.shields.io/twitter/follow/ahsan_habib_1?style=social)
 
 SiteGuardian is an advanced **monitoring and alert system** designed to protect and manage industrial sites, ensuring optimal safety and efficiency. It allows administrators and managers to assign devices, track activity, and respond to incidents in real time.
@@ -29,8 +29,8 @@ To install SiteGuardian, follow these steps:
 ### Clone the Repository:
 
 ```bash
-git clone https://github.com/ahsan201/SiteGuardian-Acres-Project.git
-cd siteguardian
+git clone https://github.com/ahsan-niloy/SiteGuardian-Acres-Project.git
+cd SiteGuardian-Acres-Project
 ```
 
 ### Install Dependencies:
@@ -53,7 +53,7 @@ To use SiteGuardian, follow these steps:
 1. Start the development server:
 
 ```bash
-npm run dev
+npm start
 ```
 
 2. Open your browser and navigate to:
@@ -97,7 +97,7 @@ To contribute to SiteGuardian, follow these steps:
 
 Thanks to the following people who have contributed to this project:
 
-- [@ahsan201](https://github.com/ahsan201)
+- [@ahsan-niloy](https://github.com/ahsan-niloy)
 - [@kareenazaman](https://github.com/kareenazaman)
 - [@wasifraiyan](https://github.com/wasifraiyan)
 
